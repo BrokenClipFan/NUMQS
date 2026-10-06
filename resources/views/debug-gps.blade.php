@@ -389,7 +389,9 @@
                     });
                     const data = await res.json();
                     if (data.violation) {
-                        log('Violation Triggered: ' + data.violation.name, 'text-red-400 font-bold');
+                        const msg = 'VIOLATION TRIGGERED: ' + data.violation.name;
+                        log(msg, 'text-red-400 font-bold');
+                        alert(msg + '\nCheck the home screen or database for details!');
                     } else {
                         log('Fake BSSID successfully pinged to server!', 'text-green-400');
                     }
